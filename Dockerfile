@@ -6,6 +6,7 @@ COPY . .
 RUN CGO_ENABLED=0 go build -o /out/assets-tracker ./cmd/assets-tracker
 
 FROM alpine:3.22
+RUN apk add --no-cache ca-certificates tzdata
 RUN adduser -D -u 10001 appuser
 USER appuser
 WORKDIR /app

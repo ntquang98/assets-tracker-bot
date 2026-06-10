@@ -46,6 +46,8 @@ Update `.env` with that new `TELEGRAM_OWNER_CHAT_ID` and restart the bot.
 
 For Railway, use SQLite only on a persistent volume.
 
+Step-by-step Railway deployment: [docs/deploy-railway.md](docs/deploy-railway.md).
+
 For Oracle Cloud Always Free, see [docs/deploy-oracle-always-free.md](docs/deploy-oracle-always-free.md).
 
 Recommended env:

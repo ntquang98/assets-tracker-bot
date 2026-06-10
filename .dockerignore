@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+data
+*.db
+*.db-shm
+*.db-wal
+assets-tracker
+assets-tracker.exe
+docs
+deploy
