@@ -40,7 +40,7 @@ PORT=8080
 RAILWAY_RUN_UID=0
 ```
 
-`RAILWAY_RUN_UID=0` is required because Railway mounts volumes as root while the Docker image normally runs as a non-root user.
+`RAILWAY_RUN_UID=0` ensures the container entrypoint can initialize the root-owned Railway volume. The entrypoint then drops privileges and runs the Go process as `appuser`.
 
 Do not copy the local `.env` file into the repository.
 
