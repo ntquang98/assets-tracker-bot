@@ -1,0 +1,22 @@
+[Unit]
+Description=Assets Tracker Telegram bot
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=assets
+Group=assets
+WorkingDirectory=/opt/assets-tracker
+EnvironmentFile=/etc/assets-tracker/assets-tracker.env
+ExecStart=/opt/assets-tracker/assets-tracker
+Restart=always
+RestartSec=10
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/var/lib/assets-tracker
+
+[Install]
+WantedBy=multi-user.target

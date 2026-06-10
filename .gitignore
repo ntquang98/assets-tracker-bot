@@ -1,0 +1,8 @@
+data/
+*.db
+*.db-shm
+*.db-wal
+.env
+assets-tracker
+assets-tracker.exe
+
